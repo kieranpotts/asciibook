@@ -45,6 +45,10 @@ SHOULD NOT, OPTIONAL, and MAY are to be interpreted as described in
 
 ## Tools
 
+These scripts need Docker, so run them in a terminal on the host. The
+workspace devcontainer has no Docker, and the scripts stop with an error
+when run in that environment.
+
 - `./run/start` to boot the Asciidoctor container (detached,
   network-isolated, current working directory mounted at `/documents`).
 
