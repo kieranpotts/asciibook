@@ -1,5 +1,7 @@
 # AsciiBook
 
+<!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
+
 This is a template repository for a lightweight toolchain for authoring technical books from AsciiDoc source.
 
 <img src="./_/cover.jpeg" width="350" height="455">
