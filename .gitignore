@@ -11,4 +11,7 @@
 #
 
 # Build artifacts.
-dist/
+dist/*
+
+# Temporary files.
+tmp/*
