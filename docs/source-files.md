@@ -1,6 +1,7 @@
 # Source files
 
-The source files for the book – AsciiDoc files, plus images, style sheets, and other assets – are all bundled together in the `src` directory.
+The source files for the book – AsciiDoc files, plus images, style sheets, and
+other assets – are all bundled together in the `src` directory.
 
 The source files are organized to model the structure of the book:
 
@@ -25,6 +26,10 @@ The source files are organized to model the structure of the book:
         └── index.adoc
 ```
 
-The main entry point is `src/index.adoc`. This is the file that the `asciidoctor` program targets when compiling the book. Other `*.adoc` files are included in the book by referencing them from the root `index.adoc` file.
+The main entry point is `src/index.adoc`. This is the file that the
+`asciidoctor` program targets when compiling the book. Other `*.adoc` files are
+included in the book by referencing them from the root `index.adoc` file.
 
-The underscore (`_`) directory is the "includes" directory that contains all the assets – fonts, images, and themes – that are referenced from the source AsciiDoc files.
+The underscore (`_`) directory is the "includes" directory that contains all the
+assets – fonts, images, and themes – that are referenced from the source
+AsciiDoc files.

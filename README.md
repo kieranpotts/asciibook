@@ -2,17 +2,22 @@
 
 <!-- Agents MUST read `./AGENTS.md`. This document is primarily for humans. -->
 
-This is a template repository for a lightweight toolchain for authoring technical books from AsciiDoc source.
+This is a template repository for a lightweight toolchain for authoring
+technical books from AsciiDoc source.
 
 <img src="./_/cover.jpeg" width="350" height="455">
 
 ## Features
 
-- AsciiDoc supports formatting that is commonly used in technical books, such as code blocks.
-- Uses the official [Asciidoctor Docker](https://hub.docker.com/r/asciidoctor/docker-asciidoctor/) image for compilation.
+- AsciiDoc supports formatting that is commonly used in technical books, such as
+  code blocks.
+- Uses the official
+  [Asciidoctor Docker](https://hub.docker.com/r/asciidoctor/docker-asciidoctor/)
+  image for compilation.
 - No local installation required – just Docker.
 - Generate books in PDF, EPUB, and HTML formats.
-- Two PDFs generated: one optimized for physical bookbinding, one optimized for screen reading.
+- Two PDFs generated: one optimized for physical bookbinding, one optimized for
+  screen reading.
 - Plus, offer your customers an alternative dark-themed PDF for screen reading.
 - Automatic table-of-contents generation.
 - Chapters organized in a directory structure.
@@ -33,7 +38,12 @@ This is a template repository for a lightweight toolchain for authoring technica
 
 ## Acknowledgements
 
-This project started as a partial fork of [Liran Tal's AsciiDoc Book Starter](https://github.com/lirantal/asciidoc-book-starter/). [Adrian Kosmaczewski's eBook Template](https://github.com/akosma/eBook-Template/), and [AsciiDoctor PDF's own examples](https://github.com/asciidoctor/asciidoctor-pdf/tree/main/examples), were other sources of inspiration.
+This project started as a partial fork of
+[Liran Tal's AsciiDoc Book Starter](https://github.com/lirantal/asciidoc-book-starter/).
+[Adrian Kosmaczewski's eBook Template](https://github.com/akosma/eBook-Template/),
+and
+[AsciiDoctor PDF's own examples](https://github.com/asciidoctor/asciidoctor-pdf/tree/main/examples),
+were other sources of inspiration.
 
 -----
 
