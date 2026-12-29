@@ -47,6 +47,9 @@ host, rather than in a devcontainer.
 
 - **`make stop`** — Stop the container.
 
+- **`make format`** — Format the Markdown files, in place. To format only some
+  files, run `./run/format <file>...` directly.
+
 ## Rules
 
 - MUST run `make start` before `make build`. The build requires the container
